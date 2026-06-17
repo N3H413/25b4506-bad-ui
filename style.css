@@ -1,0 +1,45 @@
+body{
+background-color: #f4f4f9;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+font-family: Arial, sans-serif;
+}
+
+.container{
+background: white;
+padding: 30px;
+text-align: center;
+border-radius: 10px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+width: 320px;
+}
+
+.slider-wrapper{
+margin: 20px 0;
+}
+
+#volumeSlider{
+width: 100%;
+cursor: pointer;
+}
+
+.display-box{
+font-size: 1.1rem;
+margin-bottom:20px;
+}
+
+#lockBtn{
+padding: 10px 20px;
+background-color: gray;
+color: white;
+border: none;
+border-radius: 4px;
+font-weight: bold;
+cursor: pointer;
+position: absolute;
+}
+
+#lockBtn:hover{background-color: red}
